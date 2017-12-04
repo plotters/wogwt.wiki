@@ -1,4 +1,4 @@
-CustomFieldSerializer
+# CustomFieldSerializer
 
 This is not about WOGWT in particular, but for anyone who wants to customize the way GWT serializes objects - this is done by using a CustomFieldSerializer.
 
