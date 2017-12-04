@@ -15,7 +15,7 @@ The implementation class has be associated with the interface classes by setting
 
 So a service with one function that returns an array of EOs would look like this:
 
-your/app/gwt/rpc/EOService.java ``` package your.app.gwt.rpc;
+your/app/gwt/rpc/EOService.java `` package your.app.gwt.rpc;
 
 import wogwt.translatable.WOGWTClientUtil; import your.app.gwt.eo.RootEntityClient;
 
@@ -32,7 +32,7 @@ public static class Util {
 }
 
 public NSArray<RootEntityClient> allRootEntities();
-} ```
+} ``
 
 your/app/gwt/rpc/EOServiceAsync.java ``` package your.app.gwt.rpc;
 
