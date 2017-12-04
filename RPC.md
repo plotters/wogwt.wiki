@@ -7,9 +7,11 @@ MyServiceAsync.java (interface)
 MyServiceImpl.java (class)
 The two interfaces follow regular GWT conventions, so you can read the GWT documentation to find out more.
 
-The implementation class is different from standard GWT because it doesn't extend RemoteServiceSerlvet since we aren't using servlets. Instead your implementation class should: * extend wogwt.server.rpc.WOGWTRpcService * have a constructor that takes a WOContext parameter
+The implementation class is different from standard GWT because it doesn't extend RemoteServiceSerlvet since we aren't using servlets. Instead your implementation class should: 
+* extend wogwt.server.rpc.WOGWTRpcService 
+* have a constructor that takes a WOContext parameter
 
-The implementation class has be associated with the interface classes by setting the property 'wogwt.rpcImplementationPackage' to be the package containing your service implementations. For example: wogwt.rpcImplementationPackage = your.app.server.rpc
+The implementation class has be associated with the interface classes by setting the property `wogwt.rpcImplementationPackage` to be the package containing your service implementations. For example: wogwt.rpcImplementationPackage = your.app.server.rpc
 
 So a service with one function that returns an array of EOs would look like this:
 
