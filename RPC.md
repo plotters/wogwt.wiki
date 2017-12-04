@@ -15,35 +15,37 @@ The implementation class has be associated with the interface classes by setting
 
 So a service with one function that returns an array of EOs would look like this:
 
-your/app/gwt/rpc/EOService.java `` package your.app.gwt.rpc;
+`your/app/gwt/rpc/EOService.java `
 
-import wogwt.translatable.WOGWTClientUtil; import your.app.gwt.eo.RootEntityClient;
+`package your.app.gwt.rpc;`
 
-import com.google.gwt.core.client.GWT; import com.google.gwt.user.client.rpc.RemoteService; import com.google.gwt.user.client.rpc.ServiceDefTarget; import com.webobjects.foundation.NSArray;
+`import wogwt.translatable.WOGWTClientUtil; import your.app.gwt.eo.RootEntityClient;`
 
-public interface EOService extends RemoteService {
+`import com.google.gwt.core.client.GWT; import com.google.gwt.user.client.rpc.RemoteService; import com.google.gwt.user.client.rpc.ServiceDefTarget; import com.webobjects.foundation.NSArray;`
 
-public static class Util {
-    public static EOServiceAsync getInstance() {
-        EOServiceAsync service = (EOServiceAsync)GWT.create(EOService.class);
-        ((ServiceDefTarget)service).setServiceEntryPoint(WOGWTClientUtil.rpcUrl());
-        return service;
-    }
-}
+`public interface EOService extends RemoteService {`
 
-public NSArray<RootEntityClient> allRootEntities();
-} ``
+`public static class Util {`
+    `public static EOServiceAsync getInstance() {`
+        `EOServiceAsync service = (EOServiceAsync)GWT.create(EOService.class);`
+        `((ServiceDefTarget)service).setServiceEntryPoint(WOGWTClientUtil.rpcUrl());`
+        `return service;`
+    `}`
+`}`
 
-your/app/gwt/rpc/EOServiceAsync.java ``` package your.app.gwt.rpc;
+`public NSArray<RootEntityClient> allRootEntities();`
+`} ```
 
-import your.app.gwt.eo.RootEntityClient;
+`your/app/gwt/rpc/EOServiceAsync.java ``` package your.app.gwt.rpc;`
 
-import com.google.gwt.user.client.rpc.AsyncCallback; import com.webobjects.foundation.NSArray;
+`import your.app.gwt.eo.RootEntityClient;`
 
-public interface EOServiceAsync {
+`import com.google.gwt.user.client.rpc.AsyncCallback; import com.webobjects.foundation.NSArray;`
 
-public void allRootEntities(AsyncCallback<NSArray<RootEntityClient>> callback);
-} ```
+`public interface EOServiceAsync {`
+
+`public void allRootEntities(AsyncCallback<NSArray<RootEntityClient>> callback);`
+`} 
 
 your/app/server/rpc/EOServiceImpl.java ``` package your.app.server.rpc;
 
